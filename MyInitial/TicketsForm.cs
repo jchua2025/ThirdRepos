@@ -32,18 +32,39 @@ namespace Ticketing
 
             if (chkDiscount.Checked)
                 { mDiscount = true; }
+            else if (chkDiscount2.Checked)
+            { mDiscount = true; }
+            else { mDiscount = false; }
 
             if (radBalcony.Checked)
-                { mSection = 1; }
+            { mSection = 1; }
             if (radGeneral.Checked)
-                { mSection = 2; }
+            { mSection = 2; }
             if (radBox.Checked)
-                { mSection = 3; }
+            { mSection = 3; }
 
             mTicketPrice = new TicketPrice(mSection, mQuantity, mDiscount);
 
             mTicketPrice.calculatePrice();
             lblAmount.Text = System.Convert.ToString(mTicketPrice.AmountDue);
         }
-     }
+
+        private void chkDiscount_CheckedChanged(object sender, EventArgs e)
+        {
+            if (chkDiscount.Checked)
+            {
+                chkDiscount2.Checked = false;
+            }
+
+        }
+        private void chkDiscount2_CheckedChanged(object sender, EventArgs e)
+        {
+            if (chkDiscount2.Checked)
+            {
+                chkDiscount.Checked = false;
+            }
+
+
+        }
+    }
 }
