@@ -38,7 +38,11 @@
 			this.radBox = new System.Windows.Forms.RadioButton();
 			this.grpSection = new System.Windows.Forms.GroupBox();
 			this.cmdCalculate = new System.Windows.Forms.Button();
+<<<<<<< HEAD
 			this.radStalls = new System.Windows.Forms.RadioButton();
+=======
+			this.chkDiscount2 = new System.Windows.Forms.CheckBox();
+>>>>>>> feat1.2_discount_type
 			this.grpSection.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -84,6 +88,10 @@
 			this.chkDiscount.TabIndex = 5;
 			this.chkDiscount.Text = "Senior / Student";
 			this.chkDiscount.UseVisualStyleBackColor = true;
+<<<<<<< HEAD
+=======
+			this.chkDiscount.CheckedChanged += new System.EventHandler(this.chkDiscount_CheckedChanged);
+>>>>>>> feat1.2_discount_type
 			// 
 			// radBalcony
 			// 
@@ -119,7 +127,10 @@
 			// 
 			// grpSection
 			// 
+<<<<<<< HEAD
 			this.grpSection.Controls.Add(this.radStalls);
+=======
+>>>>>>> feat1.2_discount_type
 			this.grpSection.Controls.Add(this.radBox);
 			this.grpSection.Controls.Add(this.radGeneral);
 			this.grpSection.Controls.Add(this.radBalcony);
@@ -140,6 +151,7 @@
 			this.cmdCalculate.UseVisualStyleBackColor = true;
 			this.cmdCalculate.Click += new System.EventHandler(this.cmdCalculate_Click);
 			// 
+<<<<<<< HEAD
 			// radStalls
 			// 
 			this.radStalls.AutoSize = true;
@@ -150,12 +162,28 @@
 			this.radStalls.Text = "Box Stalls";
 			this.radStalls.UseVisualStyleBackColor = true;
 			this.radStalls.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
+=======
+			// chkDiscount2
+			// 
+			this.chkDiscount2.AutoSize = true;
+			this.chkDiscount2.Location = new System.Drawing.Point(247, 95);
+			this.chkDiscount2.Name = "chkDiscount2";
+			this.chkDiscount2.Size = new System.Drawing.Size(49, 17);
+			this.chkDiscount2.TabIndex = 11;
+			this.chkDiscount2.Text = "Child";
+			this.chkDiscount2.UseVisualStyleBackColor = true;
+			this.chkDiscount2.CheckedChanged += new System.EventHandler(this.chkDiscount2_CheckedChanged);
+>>>>>>> feat1.2_discount_type
 			// 
 			// TicketsForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(608, 445);
+<<<<<<< HEAD
+=======
+			this.Controls.Add(this.chkDiscount2);
+>>>>>>> feat1.2_discount_type
 			this.Controls.Add(this.cmdCalculate);
 			this.Controls.Add(this.grpSection);
 			this.Controls.Add(this.chkDiscount);
@@ -185,7 +213,11 @@
         private System.Windows.Forms.RadioButton radBox;
         private System.Windows.Forms.GroupBox grpSection;
         private System.Windows.Forms.Button cmdCalculate;
+<<<<<<< HEAD
 		private System.Windows.Forms.RadioButton radStalls;
+=======
+		private System.Windows.Forms.CheckBox chkDiscount2;
+>>>>>>> feat1.2_discount_type
 	}
 }
 
